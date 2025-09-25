@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34916.146
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CharSwapApp", "CharSwapApp\CharSwapApp.csproj", "{AD62699E-72E6-4B81-B90F-9189F06310A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD62699E-72E6-4B81-B90F-9189F06310A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD62699E-72E6-4B81-B90F-9189F06310A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD62699E-72E6-4B81-B90F-9189F06310A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD62699E-72E6-4B81-B90F-9189F06310A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4087954E-F9F6-42FE-8E6A-32A6EAD1E676}
+	EndGlobalSection
+EndGlobal
